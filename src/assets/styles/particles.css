@@ -1,0 +1,16 @@
+@keyframes twinkle-glow {
+  0%, 100% {
+    opacity: 0.2;
+    transform: translate(0, 0) scale(1) rotate(45deg);
+    filter: blur(0.5px);
+  }
+  50% {
+    opacity: 1;
+    transform: translate(1px, -1px) scale(1.4) rotate(45deg);
+    filter: blur(0);
+  }
+}
+
+.animate-twinkle-glow {
+  animation: twinkle-glow ease-in-out infinite;
+}
