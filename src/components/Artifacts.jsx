@@ -32,36 +32,42 @@ export default function Artifacts() {
       image: suarakan,
       desc: "a platform for voicing aspirations or petitions submitted by all Indonesian citizens in the effort to build a better Indonesia",
       aura: "emerald",
+      link: ""
     },
     {
       name: "Transmanagemnt App",
       image: trans,
       desc: "Manage customer payments order service and monitoring network for Internet Service Provider (ISP) companies.",
       aura: "cyan",
+      link: ""
     },
     {
       name: "Crusscure",
       image: kpk,
       desc: "global communication forum that facilitates the sharing of health-related information.",
       aura: "violet",
+      link: ""
     },
     {
       name: "Pesona Cirebon Regency",
       image: samasta,
       desc: "Landing page for the flagship housing project from Perum Perumnas, the only State-Owned Enterprise (BUMN) developer in Cirebon.",
       aura: "amber",
+      link: "https://perumnascirebon.com/"
     },
     {
       name: "Mikobot",
       image: mikobot,
       desc: "Configuration your Mikrotik router easily with AI Chatbot and Automation.",
       aura: "amber",
+      link: ""
     },
     {
       name: "IKokoyNotes",
       image: blog,
       desc: "Personal blog and notes site to share knowledge about programming and technology.",
       aura: "amber",
+      link: ""
     },
   ];
 
@@ -120,7 +126,7 @@ export default function Artifacts() {
             </div>
 
             {/* Floating project card */}
-            <div className="relative rounded-3xl overflow-hidden border border-emerald-400/30 shadow-[0_0_40px_rgba(0,255,150,0.2)] transform rotate-[-2deg] group-hover:rotate-0 transition-all duration-700">
+            <a href={proj.link} target="_blank" className="relative rounded-3xl overflow-hidden border border-emerald-400/30 shadow-[0_0_40px_rgba(0,255,150,0.2)] transform rotate-[-2deg] group-hover:rotate-0 transition-all duration-700">
               <img
                 src={proj.image}
                 alt={proj.name}
@@ -135,7 +141,7 @@ export default function Artifacts() {
                 </h3>
                 <p className="text-sm text-slate-300">{proj.desc}</p>
               </div>
-            </div>
+            </a>
           </motion.div>
         ))}
       </div>
