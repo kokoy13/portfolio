@@ -1,7 +1,7 @@
 
 import { useEffect } from "react";
 import journey from "../assets/img/journey1.jpg";
-import journey2 from "../assets/img/journey2.jpg";
+import journey6 from "../assets/img/journey6.jpg";
 import journey3 from "../assets/img/journey3.jpg";
 import journey4 from "../assets/img/journey4.jpg";
 import journey5 from "../assets/img/journey5.jpg";
@@ -43,12 +43,12 @@ function Adventure() {
           {/* 5 Pecahan Gambar Tidak Simetris */}
           <div className="relative w-full h-full">
             <img
-              src={journey}
+              src={journey5}
               alt="fragment1"
               className="absolute top-0 left-10 w-40 h-40 object-cover rounded-xl -rotate-6 border border-emerald-500/30 shadow-[0_0_20px_rgba(0,255,200,0.2)]"
             />
             <img
-              src={journey2}
+              src={journey}
               alt="fragment2"
               className="absolute top-10 right-4 w-48 h-48 object-cover rounded-2xl rotate-[5deg] border border-emerald-500/30 shadow-[0_0_25px_rgba(0,255,200,0.25)]"
             />
@@ -63,7 +63,7 @@ function Adventure() {
               className="absolute bottom-0 right-12 w-36 h-36 object-cover rounded-xl rotate-[-4deg] border border-emerald-500/30 shadow-[0_0_20px_rgba(0,255,200,0.2)]"
             />
             <img
-              src={journey5}
+              src={journey6}
               alt="fragment5"
               className="absolute top-1/3 left-1/2 -translate-x-1/2 w-52 h-52 object-cover rounded-2xl rotate-[12deg] border border-emerald-500/30 shadow-[0_0_25px_rgba(0,255,200,0.3)]"
             />
